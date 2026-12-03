@@ -74,6 +74,7 @@
 - [Anubis](https://github.com/TecharoHQ/anubis) - 轻量防 AI 爬虫安全防火墙，通过特征请求精准拦截训练爬虫。
 - [Caddy](https://github.com/caddyserver/caddy) - Go 编写的现代 Web 服务器与反向代理，以开箱即用的自动 HTTPS 证书签发与极简配置著称。
 - [Cloudflared](https://github.com/cloudflare/cloudflared) - Cloudflare Tunnel 客户端，免公网 IP 将内网 Web 服务安全暴露。
+- [Corvus](https://github.com/corvus-gateway/corvus) - 自带 WAF 的自托管反向代理，类似 Nginx Proxy Manager 的 Web 面板，支持 Let's Encrypt、自动封禁 IP、限流、人机验证与排队等候室，单个 Docker 容器即可运行。
 - [DDNS-Go](https://github.com/jeessy2/ddns-go) - 极简动态域名解析客户端，支持阿里、腾讯、Cloudflare 等主流服务商。
 - [frp](https://github.com/fatedier/frp) - 高性能内网穿透反向代理工具，支持多协议流量安全转发。
 - [HAProxy](https://github.com/haproxy/haproxy) - 高可靠 TCP/HTTP 负载均衡器，广泛用于流量分发、高可用与 TLS 终结。
