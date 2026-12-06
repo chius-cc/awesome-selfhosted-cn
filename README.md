@@ -130,6 +130,7 @@
 - [PeaNUT](https://github.com/Brandawg93/PeaNUT) - 轻量现代的 Network UPS Tools (NUT) Web 监控面板，实时展示 UPS 电量、负载与功耗状态。
 - [Portainer](https://github.com/portainer/portainer) - 轻量容器管理面板，提供 Docker/Kubernetes 的图形化监控与运维。
 - [Prometheus](https://github.com/prometheus/prometheus) - 云原生时序数据库与监控告警引擎，云原生生态的事实标准。
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - 自托管网站监控工具，支持 HTTP 可用性、TLS 证书和域名到期检查，并提供公开状态页。
 - [Traccar](https://github.com/traccar/traccar) - GPS 实时位置追踪平台，支持上千种硬件设备与手机客户端。
 - [Uptime Kuma](https://github.com/louislam/uptime-kuma) - 高颜值服务状态监控看板，支持飞书、钉钉、微信、Telegram 等渠道低延迟告警。
 
