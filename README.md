@@ -42,7 +42,7 @@
 ---
 
 ## 操作系统
-- [fnOS](https://www.fnnas.com/) - 国产 NAS 系统，界面媲美群晖，内置丰富国情化应用。
+- [fnOS](https://fnnas.com/) - 国产 NAS 系统，界面媲美群晖，内置丰富国情化应用。
 - [ImmortalWrt](https://github.com/immortalwrt/immortalwrt) - 针对国内网络深度优化的 OpenWrt 分支，包源丰富，运行稳定。
 - [iStoreOS](https://github.com/istoreos/istoreos) - 基于 OpenWrt 的轻量路由与 NAS 系统，界面友好，内置应用商店。
 - [OpenMediaVault](https://github.com/openmediavault/openmediavault) - 基于 Debian 的开源 NAS 系统，模块化设计，适合旧硬件改装。
@@ -91,7 +91,7 @@
 - [ZeroTier](https://github.com/zerotier) - 采用 SDN 技术的自组网穿透工具，将分布各地的设备连入同一虚拟局域网。
 
 ## 文件管理
-- [Alist](https://github.com/alist-org/alist) - 多云盘文件列表程序，支持几十种网盘挂载，统一提供 WebDAV 与离线下载。
+- [Alist](https://github.com/AlistGo/alist) - 多云盘文件列表程序，支持几十种网盘挂载，统一提供 WebDAV 与离线下载。
 - [MinIO](https://github.com/minio/minio) - 高性能、兼容 S3 API 的自托管的轻量对象存储。
 - [OpenList](https://github.com/OpenListTeam/OpenList) - 国人主导的 Alist 社区分支，专注性能优化与自定义聚合。
 - [Syncthing](https://github.com/syncthing/syncthing) - 去中心化端到端文件同步工具，设备间点对点传输，不依赖中心服务器。
@@ -119,7 +119,7 @@
 - [it-tools](https://github.com/CorentinTh/it-tools) - 开发者在线工具箱，内置上百种编码转换、加密调试与实用算法。
 - [Kiwix](https://github.com/kiwix) - 离线百科阅读器，支持维基百科、StackOverflow 等离线数据库，适合断网环境。
 - [Mealie](https://github.com/mealie-recipes/mealie) - 精致食谱与饮食计划管理系统，支持自动解析网络食谱并生成购物清单。
-- [Reactive-Resume](https://github.com/AmruthPillai/Reactive-Resume) - 免费自建个人简历生成器，支持多模板切换与实时 PDF 预览。
+- [Reactive-Resume](https://github.com/reactive-resume/reactive-resume) - 免费自建个人简历生成器，支持多模板切换与实时 PDF 预览。
 - [SearXNG](https://github.com/searxng/searxng) - 隐私优先的元搜索引擎，聚合各大搜索引擎结果，不追踪用户。
 - [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) - 全功能本地 PDF 处理器，支持合并、拆分、OCR、格式转换与去水印。
 - [TREK](https://github.com/liketrek/TREK) - 自托管开源旅行与行程规划平台，支持多人协作、地图路线、预算管理、离线 PWA 与 AI MCP 接入。
@@ -140,15 +140,15 @@
 
 ## AI
 - [AstrBot](https://github.com/AstrBotDevs/AstrBot) - 支持多 IM 平台的 AI Agent 开发框架，集成了 QQ、Telegram、Discord 等渠道与 LLM/插件体系，可替代 OpenClaw 实现个人 AI 助手。
-- [Cherry Studio](https://github.com/cherry-studio/cherry-studio) - 高颜值多模型 AI 桌面客户端，适配自托管 AI 网关与本地开源模型。
+- [Cherry Studio](https://github.com/CherryHQ/cherry-studio) - 高颜值多模型 AI 桌面客户端，适配自托管 AI 网关与本地开源模型。
 - [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) - Go 编写的 AI CLI 代理服务，将 Claude Code、Codex、Gemini CLI 等工具封装为标准兼容 API 接口。
-- [ComfyUI](https://github.com/comfyanonymous/ComfyUI) - 基于节点工作流的 AI 图像生成界面，Stable Diffusion 工业级出图的首选。
+- [ComfyUI](https://github.com/Comfy-Org/ComfyUI) - 基于节点工作流的 AI 图像生成界面，Stable Diffusion 工业级出图的首选。
 - [Dify](https://github.com/langgenius/dify) - 可视化 LLM 应用开发平台，支持 RAG、工作流编排与 Agent 智能代理。
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) - Nous Research 出品的通用 AI 智能体框架，带来未来自动化开发的更多可能。
 - [Langfuse](https://github.com/langfuse/langfuse) - 开源 AI 工程与 LLM 可观测性平台，支持调用链追踪、Prompt 版本管理、效果评估与成本统计。
-- [LobeHub](https://github.com/lobehub/lobe-chat) - 现代化 AI 聊天客户端，支持丰富插件与多模型切换。
+- [LobeHub](https://github.com/lobehub/lobehub) - 现代化 AI 聊天客户端，支持丰富插件与多模型切换。
 - [n8n](https://github.com/n8n-io/n8n) - 可自托管的低代码自动化工作流平台，支持接入各类 AI 模型与互联网服务。
-- [New API](https://github.com/songquanpeng/new-api) - 大模型 API 中转、分发与多商户计费管理，对标上游 One API 做了深度优化。
+- [New API](https://github.com/QuantumNous/new-api) - 大模型 API 中转、分发与多商户计费管理，对标上游 One API 做了深度优化。
 - [OmniRoute](https://github.com/cheaper-inference/OmniRoute) - 开源大模型聚合路由与 API 网关，提供统一 OpenAI 兼容接口，支持多渠道故障切换与上下文压缩。
 - [Open WebUI](https://github.com/open-webui/open-webui) - 类 ChatGPT 界面的自建大语言模型 Web UI，完美适配 Ollama 离线模型。
 - [OpenClaw](https://github.com/openclaw/openclaw) - 自托管、高扩展性的个人 AI 语音与即时通信助手。
