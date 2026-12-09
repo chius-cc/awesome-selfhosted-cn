@@ -165,6 +165,7 @@
 - [itzg/minecraft-server](https://github.com/itzg/docker-minecraft-server) - Docker Minecraft 私服一键部署镜像，高度自动化，支持多版本与模组。
 - [K3s](https://github.com/k3s-io/k3s) - 专为边缘与轻量硬件打造的极简 K8s 发行版，HomeLab 容器编排首选。
 - [NapCat](https://github.com/NapNeko/NapCatQQ) - 轻量 Linux QQ 机器人运行框架，无需桌面环境与扫码。
+- [ProPR](https://github.com/integry/propr) - 可自托管的 GitHub 开发流程编排工具，通过独立的 Docker 容器和 Git 工作树并行运行编程智能体，将带标签的议题转为可审查的拉取请求。
 - [Supabase](https://github.com/supabase/supabase) - 开源 Firebase 替代方案，一站式提供 PostgreSQL、身份认证、对象存储、实时订阅与 Edge Functions。
 
 ## 博客与社交
