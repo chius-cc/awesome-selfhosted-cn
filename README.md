@@ -67,6 +67,7 @@
 - [PhotoPrism](https://github.com/photoprism/photoprism) - 基于 AI 的智能照片管理服务，支持自动标签、地理位置聚类与人脸识别。
 - [Piik](https://github.com/TNTcraftHIM/Piik) - 轻量自托管低延迟屏幕共享平台，基于 WebRTC P2P 与 SFU 中继，支持房间语音、远程键鼠控制与网页免插件观看。
 - [RomM](https://github.com/rommapp/romm) - 自托管游戏 ROM 管理与在线模拟器播放平台，支持 400+ 平台元数据刮削、多磁盘游戏与模组管理，内置 EmulatorJS 浏览器游玩。
+- [SakuraMedia](https://github.com/tinypinglite/sakuramedia) - 面向 NAS 与 115 / 光鸭网盘的自建私人影库工作台，支持只读扫描老库、多源刮削、缩略图时间轴、孤儿时刻与独立切片、以图搜画面及 STRM 导出。
 
 ## 网络
 - [3x-ui](https://github.com/MHSanaei/3x-ui) - 多协议网络代理与流量监控 Web 控制面板，支持多用户管理、流量统计与自动 TLS 证书配置。
