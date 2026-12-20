@@ -139,6 +139,7 @@
 - [Home Assistant](https://github.com/home-assistant/core) - 开源智能家居平台，将千百种不同协议的智能设备统一接入，实现高级联动。
 
 ## AI
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - 开源自托管 AI API 网关 / Token 中转站系统，Go + React，MIT 协议。支持 OpenAI 与 Anthropic 兼容及跨协议转换、多上游密钥池与自动故障转移、按模型/分组/客户倍率计费与预付余额冻结结算、RPM/TPM 限流，可用 Docker 一键部署。
 - [AstrBot](https://github.com/AstrBotDevs/AstrBot) - 支持多 IM 平台的 AI Agent 开发框架，集成了 QQ、Telegram、Discord 等渠道与 LLM/插件体系，可替代 OpenClaw 实现个人 AI 助手。
 - [Cherry Studio](https://github.com/CherryHQ/cherry-studio) - 高颜值多模型 AI 桌面客户端，适配自托管 AI 网关与本地开源模型。
 - [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) - Go 编写的 AI CLI 代理服务，将 Claude Code、Codex、Gemini CLI 等工具封装为标准兼容 API 接口。
