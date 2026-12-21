@@ -86,6 +86,7 @@
 - [Nginx Proxy Manager](https://github.com/NginxProxyManager/nginx-proxy-manager) - 可视化 Nginx 反代管理面板，内置 Let's Encrypt SSL 自动申请与续期。
 - [NPS](https://github.com/ehang-io/nps) - 带 Web 页面的高性能内网穿透/代理服务器，配置简单，功能齐全。
 - [OpenClash](https://github.com/vernesong/OpenClash) - OpenWrt/iStoreOS 路由器下的规则网络代理客户端。
+- [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) - 从 100 多个公开列表或自己的列表收集 HTTP/SOCKS 代理，向指定网站发真实请求逐个检测，可用的通过一个本地轮换端口（HTTP + SOCKS5）提供，可导出 Clash / sing-box，支持 Docker 和中文界面。
 - [Sub-Store](https://github.com/sub-store-org/Sub-Store) - 功能丰富的高级代理订阅管理与格式转换工具，支持 Mihomo、Surge、Stash、Shadowrocket 等主流客户端。
 - [Tailscale](https://github.com/tailscale) - 基于 WireGuard 的零配置虚拟组网工具，轻松实现跨域内网互联。
 - [ZeroTier](https://github.com/zerotier) - 采用 SDN 技术的自组网穿透工具，将分布各地的设备连入同一虚拟局域网。
