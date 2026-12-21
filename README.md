@@ -152,6 +152,7 @@
 - [OmniRoute](https://github.com/cheaper-inference/OmniRoute) - 开源大模型聚合路由与 API 网关，提供统一 OpenAI 兼容接口，支持多渠道故障切换与上下文压缩。
 - [Open WebUI](https://github.com/open-webui/open-webui) - 类 ChatGPT 界面的自建大语言模型 Web UI，完美适配 Ollama 离线模型。
 - [OpenClaw](https://github.com/openclaw/openclaw) - 自托管、高扩展性的个人 AI 语音与即时通信助手。
+- [QuantDinger](https://github.com/OpenByteInc/QuantDinger) - 可通过 Docker Compose 自托管的量化研究平台，支持 AI 辅助研究、Python 策略回测和模拟交易。
 
 ## 开发与部署
 - [Argo CD](https://github.com/argoproj/argo-cd) - Kubernetes 声明式 GitOps 持续交付平台，应用状态与 Git 仓库自动同步。
